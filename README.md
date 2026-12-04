@@ -22,6 +22,7 @@ either **on-site** at the customer or **hosted by LNKXR as Hardware-as-a-Service
 | `CLAUDE.md` | Project rules and context for Claude Code |
 | `CHANGELOG.md` | Version history and decisions |
 | `designs/` | Archive of final designs: renders + standalone component pages ([overview](designs/README.md)) |
+| `media/` | Published media: `haas-rack-film.mp4` (rack concept film, 720×1280, H.264, no audio) and its poster |
 | `_config.yml` | Keeps docs and design archive out of the published site |
 
 No build step, no framework, no dependencies. Edit `index.html`, commit, push – GitHub Pages deploys automatically.
@@ -73,6 +74,14 @@ Built natively in HTML/CSS from the public promo slide `03_HaaS_NODE_website_pro
   ("Next · HIL rack"). The rack shows network uplink, **one** HaaS NODE slot, I/O · fault injection,
   source · load (display 800.2 V) and a **DUT drawer** that opens to reveal the DUT (OBC). With
   `prefers-reduced-motion` the node is shown in the rack, without motion.
+- **"Inside the HIL rack" film** (`.film`, between the journey scene and build progress): 48 s vertical concept
+  animation `media/haas-rack-film.mp4` (720×1280, H.264, ~4.5 MB, no audio) with poster `media/haas-rack-film-poster.jpg`.
+  Story: the node → replaceable function blocks → flow → node slides into the HIL rack (HV source, electronic load,
+  network, DUT drawer) → DUT drawer opens: open 11 kW OBC, control unit wired to the node → end card.
+  Labelled **"Concept animation · Vision · Rack in planning"**. Self-hosted, no external player.
+  `<video muted loop playsinline controls preload="none">`; ~5 lines of JS play it only while it is in view
+  and never autoplay with `prefers-reduced-motion`. Layout: two columns, stacked below 900 px.
+  The animation source is kept in the private `mvpzer0` repo (`HaaS_demonstrator/animation/`); the public cut has no rack-height details.
 - Build progress: Architecture ✓ · Demonstrator build (in progress) · Bring-up · First remote session.
 - **Disclosure rule:** never publish component names, channel counts, storage size, connector types,
   network topology or VLAN schemes. Only function blocks, flow and API types.
