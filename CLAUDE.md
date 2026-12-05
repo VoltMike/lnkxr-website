@@ -18,6 +18,7 @@ CNAME             # must contain: lnkxr.com — never delete
 README.md         # structure, sections, components, how to edit/deploy
 CHANGELOG.md      # version history and decisions
 designs/          # archive of final designs (renders + standalone components) – update after design changes
+media/            # published media (rack concept film mp4 + poster) – keep files small (720p, H.264, no audio)
 _config.yml       # excludes docs/designs from GitHub Pages
 ```
 
@@ -26,7 +27,7 @@ _config.yml       # excludes docs/designs from GitHub Pages
 - Claim stays **Validation without LOCK-IN.** (exact casing, trailing period)
 - Purple X identity stays. v0.3 stays the visual baseline.
 - Plain HTML/CSS, minimal JS. No frameworks (React/Next/etc.), no WordPress, no build step.
-  Exception: the HaaS console demo (~100 lines) and the Sequencer demo (~40 lines) use inline vanilla JS for their simulations (no libraries, no network).
+  Exception: the HaaS console demo (~100 lines) and the Sequencer demo (~40 lines) use inline vanilla JS for their simulations (no libraries, no network). The rack film uses ~5 lines to play only while visible.
 - No tracking: no analytics, no Meta Pixel, no cookies banner, no newsletter, no contact form, no external fonts/embeds. Contact via `mailto:hello@lnkxr.com`.
 - Do not call LNKXR a GmbH/UG or any legal entity — none exists yet.
 - AI is a product layer, not the company identity.
@@ -88,7 +89,7 @@ v1.0 → Public launch
 
 ## Page sections (index.html)
 1. Hero · 2. Problem (`#vision`) · 3. Let engineering flow (`#flow`) – animated architecture SVG
-3b. HaaS NODE (`#node`) – demonstrator hardware, under development · 4. HaaS (`#haas`) – glass console demo · 4b. Sequencer (`#sequencer`) – run demo of the hardware-neutral test sequencer · 5. Platform (`#platform`) · 6. LNKXR AI (`#ai`)
+3b. HaaS NODE (`#node`) – demonstrator hardware, under development, incl. "Inside the HIL rack" concept film (`.film`, media/haas-rack-film.mp4) · 4. HaaS (`#haas`) – glass console demo · 4b. Sequencer (`#sequencer`) – run demo of the hardware-neutral test sequencer · 5. Platform (`#platform`) · 6. LNKXR AI (`#ai`)
 7. Why LNKXR · 8. Status (`#status`) · 9. Contact (`#contact`)
 
 Architecture model shown on the site (decided 2026-11-26):

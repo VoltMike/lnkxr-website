@@ -2,6 +2,13 @@
 
 ## v0.4 – Content polishing (in progress)
 
+### 2026-12-04 · HIL rack concept film
+- New block **"Inside the HIL rack"** in `#node`: 48 s vertical concept animation of the HaaS NODE moving into a HIL rack
+  with HV source, electronic load, network and a DUT drawer that opens to show an open 11 kW OBC.
+- Self-hosted `media/haas-rack-film.mp4` (720×1280, ~4.5 MB) + poster; plays only while visible, respects `prefers-reduced-motion`, has controls.
+- Labelled "Concept animation · Vision · Rack in planning". Public cut without rack-height details (disclosure rule).
+- Design archive: `designs/renders/09_rack-film_desktop.jpg`, `09b_rack-film_mobile.jpg`.
+
 ### 2026-11-26 · Sequencer demo
 - New section **LNKXR Sequencer** (`#sequencer`): "Define the test once. Run it anywhere."
 - Clickable run demo of the MVPzer0 test sequencer with the real example sequence `power_up_smoke.json`:
