@@ -31,8 +31,9 @@ No build step, no framework, no dependencies. Edit `index.html`, commit, push â€
 
 | # | Section | Anchor | Notes |
 |---|---|---|---|
-| 1 | Hero | `#top` | Logo, headline, SIL/CHIL/HIL/AI tags, grid + scanline |
-| 2 | Problem | `#vision` | "Engineering validation is fragmented." |
+| 1 | Hero | `#top` | Logo, "Charging electronics meets the grid. We test both.", V2G/GRID/800 V/HIL tags, grid + scanline |
+| 2 | Problem | `#vision` | "Charging electronics and the grid speak different languages." |
+| 2b | What we test | `#offer` | "Pre-compliance, before certification." Path chips + 3 cards (grid connection, 800 V charging electronics, remote regression), "Test lab in preparation" |
 | 3 | Let engineering flow | `#flow` | **Animated architecture** (see below), tech cards, terminal |
 | 3b | LNKXR HaaS NODE | `#node` | **Demonstrator hardware, under development** (see below) |
 | 4 | Hardware-as-a-Service | `#haas` | **HaaS console demo** (see below) |

@@ -2,6 +2,16 @@
 
 ## v0.4 – Content polishing (in progress)
 
+### 2026-12-21 · New positioning: grid-connected power electronics
+- Hero: "Charging electronics meets the grid. We test both." Kicker "Independent test lab for grid-connected power electronics",
+  new subline, signal strip V2G · GRID · 800 V · HIL, primary button "WHAT WE TEST".
+- Problem (`#vision`): "Charging electronics and the grid speak different languages." / "LNKXR speaks both."
+- New section **What we test** (`#offer`): "Pre-compliance, before certification." Path chips
+  (your device → LNKXR pre-compliance → accredited certification → market), three cards, "Test lab in preparation · first
+  pre-compliance projects planned for 2027". Navigation: added `OFFER`.
+- Meta description and contact line updated. Name, claim, visual baseline and all demos unchanged.
+- Decision and reasoning: private repo `mvpzer0/business/2026-12-21_LNKXR_Strategie_Neuausrichtung.md`.
+
 ### 2026-12-04 · HIL rack concept film
 - New block **"Inside the HIL rack"** in `#node`: 48 s vertical concept animation of the HaaS NODE moving into a HIL rack
   with HV source, electronic load, network and a DUT drawer that opens to show an open 11 kW OBC.

@@ -32,6 +32,7 @@ _config.yml       # excludes docs/designs from GitHub Pages
 - Do not call LNKXR a GmbH/UG or any legal entity — none exists yet.
 - AI is a product layer, not the company identity.
 - Small, meaningful commits. One issue/section at a time.
+- **Positioning (decided 2026-12-21): independent test lab for grid-connected power electronics, focus on bidirectional charging.** Entry product: grid-connection pre-compliance check (before certification) for storage/PV inverters, wallboxes and on-board chargers. Accredited bodies (TÜV, Kiwa, VDE) are partners, not competitors – never claim LNKXR certifies. AI and the sequencer build the test library (a tool, not the headline); HaaS = remote access for regression tests.
 - **Offering focus: SIL, CHIL, HIL and LAB/HW. Pure simulation (SIM) is NOT part of the offering** — too much competition from established vendors. Do not reintroduce "simulation" as an execution target.
 - **Deployment model: on-site at the customer, or hosted by LNKXR as Hardware-as-a-Service (HaaS).**
 - Demos must be labelled honestly (e.g. "Concept preview · simulated data"). Never present the HaaS console or the Sequencer demo as a live service.
@@ -65,9 +66,12 @@ Responsive; respect `prefers-reduced-motion`.
 - Principle: Hardware is replaceable. Validation knowledge is not.
 - Value: Your validation knowledge should outlive your toolchain.
 - AI: Engineering knowledge shouldn't end in documents. / Make engineering knowledge executable.
-- Hero (current): One validation flow. Any tool. Any hardware.
+- Hero (current, since 2026-12-21): Charging electronics meets the grid. We test both.
+- Hero (previous): One validation flow. Any tool. Any hardware.
+- Problem: Charging electronics and the grid speak different languages. / LNKXR speaks both.
+- Offer: Pre-compliance, before certification.
 - HaaS: Your DUT. Our bench. Full control.
-- Positioning: Vendor-neutral validation for power electronics and embedded systems.
+- Positioning: Independent test lab for grid-connected power electronics.
 - Contact: Validation should move with engineering.
 
 Tone: short sentences, technically credible. No "revolutionary / game-changing / world-leading",
@@ -88,7 +92,7 @@ v1.0 → Public launch
 6. LNKXR AI (align with MVPzer0)  7. Why LNKXR  8. Development status  9. Contact
 
 ## Page sections (index.html)
-1. Hero · 2. Problem (`#vision`) · 3. Let engineering flow (`#flow`) – animated architecture SVG
+1. Hero · 2. Problem (`#vision`) · 2b. Offer (`#offer`) – pre-compliance cards, lab in preparation · 3. Let engineering flow (`#flow`) – animated architecture SVG
 3b. HaaS NODE (`#node`) – demonstrator hardware, under development, incl. "Inside the HIL rack" concept film (`.film`, media/haas-rack-film.mp4) · 4. HaaS (`#haas`) – glass console demo · 4b. Sequencer (`#sequencer`) – run demo of the hardware-neutral test sequencer · 5. Platform (`#platform`) · 6. LNKXR AI (`#ai`)
 7. Why LNKXR · 8. Status (`#status`) · 9. Contact (`#contact`)
 
@@ -98,7 +102,7 @@ KNOWLEDGE → LNKXR CORE (AI extract → knowledge model → validation intent)
           → SIL | CHIL | HIL | LAB/HW  (via adapters; deployed on-site or hosted/HaaS)
           → EVIDENCE (results · traceability · report)
 ```
-CSS of new components is scoped: architecture under `.arch`, node under `#node`, console under `#haas`, sequencer under `#sequencer`.
+CSS of new components is scoped: architecture under `.arch`, node under `#node`, console under `#haas`, sequencer under `#sequencer`, offer under `#offer`.
 Note: `#seq` is already used inside the HaaS console – do not reuse it.
 
 **HaaS NODE disclosure (from mvpzer0/HaaS_demonstrator):** public = function blocks, flow, API types (REST, MQTT, web UI).
@@ -112,4 +116,5 @@ favicon from purple X · OpenGraph/social image · v0.4 copy · v1.0 launch chec
 This repo is public: keep internal tooling details out of it.
 - Working: AI-assisted extraction of engineering documents with a local LLM on on-prem GPU compute (manual baseline).
 - Working: hardware-neutral test sequencer with adapter interface (simulator adapter only).
-- Future: execution on real SIL/CHIL/HIL/LAB hardware and hosted HaaS benches — describe as vision, not as shipped.
+- Working (example only): grid-connection pre-compliance demo sequence on the simulator, placeholder limits.
+- Future: execution on real SIL/CHIL/HIL/LAB hardware, the pre-compliance lab itself and hosted HaaS benches — describe as in preparation / vision, not as shipped. No paying customers yet: no references, no logos.

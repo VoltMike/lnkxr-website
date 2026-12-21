@@ -21,6 +21,8 @@ It is excluded from the published site via `_config.yml`.
 | `renders/05_build-progress.png` | Build progress: Architecture ✓ · Demonstrator build · Bring-up · First remote session |
 | `renders/06_haas-console_running.png` | HaaS console during a run with phase-loss derate |
 | `renders/06b_haas-console_power-path.png` | Console power path with circuit symbols |
+| `renders/01b_hero_grid-positioning.png` | Hero with the grid positioning (2026-12-21) |
+| `renders/09_offer.png` | "What we test" section: path chips and three offer cards |
 | `renders/08_sequencer_fault-run.png` | Sequencer after a run with injected fault (PWR-004 FAIL, PWR-005 SKIP) |
 | `renders/08b_sequencer_mobile.png` | Sequencer on a phone (390 px) |
 | `renders/09_rack-film_desktop.jpg` | Rack film block in `#node`: copy left, 9:16 video right |
