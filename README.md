@@ -31,7 +31,7 @@ No build step, no framework, no dependencies. Edit `index.html`, commit, push �
 
 | # | Section | Anchor | Notes |
 |---|---|---|---|
-| 1 | Hero | `#top` | Logo, "Charging electronics meets the grid. We test both.", V2G/GRID/800 V/HIL tags, grid + scanline |
+| 1 | Hero | `#top` | Logo with teaser animation (`.hx`, EV ⇄ wallbox ⇄ LNKXR ⇄ grid, G2V/V2G) and standards flow (`.nf`: VDE-AR-N 4105, ISO 15118-20, IEC 61851, EN 50549-1 → pre-compliance → certification body → grid connection), "Charging electronics meets the grid. We test both.", V2G/GRID/800 V/HIL tags, grid + scanline |
 | 2 | Problem | `#vision` | "Charging electronics and the grid speak different languages." |
 | 2b | What we test | `#offer` | "Pre-compliance, before certification." Path chips + 3 cards (grid connection, 800 V charging electronics, remote regression), "Test lab in preparation" |
 | 3 | Let engineering flow | `#flow` | **Animated architecture** (see below), tech cards, terminal |

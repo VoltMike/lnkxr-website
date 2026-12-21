@@ -2,6 +2,14 @@
 
 ## v0.4 – Content polishing (in progress)
 
+### 2026-12-21 · Hero teaser: bidirectional charging and standards
+- Animated SVG over the empty lower band of the logo image (`.hx`): EV with battery level, bidirectional wallbox,
+  LNKXR pre-compliance node with rotating ring, grid tower with AC wave. Energy pulses alternate every 3 s between
+  "G2V · grid charges the car" and "V2G · car feeds the grid"; check labels FREQUENCY · VOLTAGE · P(f) · TRIP appear in turn.
+- Standards flow under the logo (`.nf`): VDE-AR-N 4105 · ISO 15118-20 · IEC 61851 · EN 50549-1 (highlighted in turn)
+  → LNKXR pre-compliance → certification body → grid connection. LNKXR prepares, accredited bodies certify.
+- SVG/SMIL and CSS only; one line of JS holds a still frame under `prefers-reduced-motion`. Logo image unchanged.
+
 ### 2026-12-21 · New positioning: grid-connected power electronics
 - Hero: "Charging electronics meets the grid. We test both." Kicker "Independent test lab for grid-connected power electronics",
   new subline, signal strip V2G · GRID · 800 V · HIL, primary button "WHAT WE TEST".
