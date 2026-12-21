@@ -2,6 +2,9 @@
 
 ## v0.4 – Content polishing (in progress)
 
+### 2026-12-21 · Wording: no "business case" labels on the site
+- Teaser tags now read "V2X · BIDIRECTIONAL CHARGING" and "SST · SOLID-STATE TRANSFORMER"; offer intro and aria-label no longer say "business cases".
+
 ### 2026-12-21 · Second business case: solid-state transformers (SST)
 - Hero teaser redrawn: grid bus on top, business case 1 V2X (EV ⇄ bidi wallbox) left, LNKXR test lab node centre
   with dashed test links, business case 2 SST (SST → 800 V DC → AI rack / HPC charger) right; 9 s cycle G2V → V2G → SST.

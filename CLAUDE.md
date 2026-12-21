@@ -32,7 +32,7 @@ _config.yml       # excludes docs/designs from GitHub Pages
 - Do not call LNKXR a GmbH/UG or any legal entity — none exists yet.
 - AI is a product layer, not the company identity.
 - Small, meaningful commits. One issue/section at a time.
-- **Positioning (decided 2026-12-21): independent test lab for grid-connected power electronics with two business cases: (1) bidirectional charging (V2X) and (2) solid-state transformers (SST).** SST: controller-HIL of the SST control, isolated DC/DC stages (DAB, CLLC) and the 800 V DC side in the LNKXR lab; medium-voltage tests only with partner labs (LNKXR has no MV grid connection); say plainly that SST standards are still being written. Entry product: grid-connection pre-compliance check (before certification) for storage/PV inverters, wallboxes and on-board chargers. Accredited bodies (TÜV, Kiwa, VDE) are partners, not competitors – never claim LNKXR certifies. AI and the sequencer build the test library (a tool, not the headline); HaaS = remote access for regression tests.
+- **Positioning (decided 2026-12-21): independent test lab for grid-connected power electronics with two focus fields: bidirectional charging (V2X) and solid-state transformers (SST).** SST: controller-HIL of the SST control, isolated DC/DC stages (DAB, CLLC) and the 800 V DC side in the LNKXR lab; medium-voltage tests only with partner labs (LNKXR has no MV grid connection); say plainly that SST standards are still being written. Entry product: grid-connection pre-compliance check (before certification) for storage/PV inverters, wallboxes and on-board chargers. Accredited bodies (TÜV, Kiwa, VDE) are partners, not competitors – never claim LNKXR certifies. AI and the sequencer build the test library (a tool, not the headline); HaaS = remote access for regression tests.
 - **Offering focus: SIL, CHIL, HIL and LAB/HW. Pure simulation (SIM) is NOT part of the offering** — too much competition from established vendors. Do not reintroduce "simulation" as an execution target.
 - **Deployment model: on-site at the customer, or hosted by LNKXR as Hardware-as-a-Service (HaaS).**
 - Demos must be labelled honestly (e.g. "Concept preview · simulated data"). Never present the HaaS console or the Sequencer demo as a live service.
@@ -70,7 +70,7 @@ Responsive; respect `prefers-reduced-motion`.
 - Hero (previous): One validation flow. Any tool. Any hardware.
 - Problem: Charging electronics and the grid speak different languages. / LNKXR speaks both.
 - Offer: Pre-compliance, before certification.
-- Business cases: V2X (bidirectional charging) · SST (solid-state transformers, controller to 800 V DC).
+- Focus fields: V2X (bidirectional charging) · SST (solid-state transformers, controller to 800 V DC).
 - HaaS: Your DUT. Our bench. Full control.
 - Positioning: Independent test lab for grid-connected power electronics.
 - Contact: Validation should move with engineering.
@@ -93,7 +93,7 @@ v1.0 → Public launch
 6. LNKXR AI (align with MVPzer0)  7. Why LNKXR  8. Development status  9. Contact
 
 ## Page sections (index.html)
-1. Hero – incl. teaser animation over the empty lower band of the logo (`.hx`: grid bus on top; left business case V2X: EV ⇄ bidi wallbox; centre LNKXR test lab node with dashed test links; right business case SST: SST box → 800 V DC → AI rack / HPC charger; 9 s cycle in three phases: G2V, V2G, SST) and the two-row flow under it (`.nf`: V2X – VDE-AR-N 4105 · ISO 15118-20 · IEC 61851 · EN 50549-1 → LNKXR pre-compliance → certification body → grid connection; SST – control · CHIL, DC/DC stages, 800 V DC output, protection → LNKXR validation → partner MV lab → field release) · 2. Problem (`#vision`) · 2b. Offer (`#offer`) – four cards in 2×2 (grid-connection pre-compliance, 800 V charging electronics, SST validation, remote regression), lab in preparation · 3. Let engineering flow (`#flow`) – animated architecture SVG
+1. Hero – incl. teaser animation over the empty lower band of the logo (`.hx`: grid bus on top; left V2X: EV ⇄ bidi wallbox; centre LNKXR test lab node with dashed test links; right SST: SST box → 800 V DC → AI rack / HPC charger; 9 s cycle in three phases: G2V, V2G, SST) and the two-row flow under it (`.nf`: V2X – VDE-AR-N 4105 · ISO 15118-20 · IEC 61851 · EN 50549-1 → LNKXR pre-compliance → certification body → grid connection; SST – control · CHIL, DC/DC stages, 800 V DC output, protection → LNKXR validation → partner MV lab → field release) · 2. Problem (`#vision`) · 2b. Offer (`#offer`) – four cards in 2×2 (grid-connection pre-compliance, 800 V charging electronics, SST validation, remote regression), lab in preparation · 3. Let engineering flow (`#flow`) – animated architecture SVG
 3b. HaaS NODE (`#node`) – demonstrator hardware, under development, incl. "Inside the HIL rack" concept film (`.film`, media/haas-rack-film.mp4) · 4. HaaS (`#haas`) – glass console demo · 4b. Sequencer (`#sequencer`) – run demo of the hardware-neutral test sequencer · 5. Platform (`#platform`) · 6. LNKXR AI (`#ai`)
 7. Why LNKXR · 8. Status (`#status`) · 9. Contact (`#contact`)
 
