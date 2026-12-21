@@ -31,9 +31,9 @@ No build step, no framework, no dependencies. Edit `index.html`, commit, push �
 
 | # | Section | Anchor | Notes |
 |---|---|---|---|
-| 1 | Hero | `#top` | Logo with teaser animation (`.hx`, EV ⇄ wallbox ⇄ LNKXR ⇄ grid, G2V/V2G) and standards flow (`.nf`: VDE-AR-N 4105, ISO 15118-20, IEC 61851, EN 50549-1 → pre-compliance → certification body → grid connection), "Charging electronics meets the grid. We test both.", V2G/GRID/800 V/HIL tags, grid + scanline |
+| 1 | Hero | `#top` | Logo with teaser animation (`.hx`: two business cases V2X and SST around the LNKXR test lab node, phases G2V · V2G · SST) and a two-row flow (`.nf`: V2X standards → pre-compliance → certification body → grid connection; SST control/DC-DC/800 V DC/protection → LNKXR validation → partner MV lab → field release), "Charging electronics meets the grid. We test both.", V2G/GRID/800 V/HIL tags, grid + scanline |
 | 2 | Problem | `#vision` | "Charging electronics and the grid speak different languages." |
-| 2b | What we test | `#offer` | "Pre-compliance, before certification." Path chips + 3 cards (grid connection, 800 V charging electronics, remote regression), "Test lab in preparation" |
+| 2b | What we test | `#offer` | "Pre-compliance, before certification." Two business cases V2X and SST, path chips + 4 cards in 2×2 (grid connection, 800 V charging electronics, SST validation, remote regression), "Test lab in preparation" |
 | 3 | Let engineering flow | `#flow` | **Animated architecture** (see below), tech cards, terminal |
 | 3b | LNKXR HaaS NODE | `#node` | **Demonstrator hardware, under development** (see below) |
 | 4 | Hardware-as-a-Service | `#haas` | **HaaS console demo** (see below) |

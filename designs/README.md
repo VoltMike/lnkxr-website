@@ -24,6 +24,8 @@ It is excluded from the published site via `_config.yml`.
 | `renders/01b_hero_grid-positioning.png` | Hero with the grid positioning (2026-12-21) |
 | `renders/01c_hero_teaser.png` | Hero teaser (V2G phase) with the standards flow under the logo |
 | `renders/01d_hero_teaser_mobile.png` | Hero teaser on a phone (390 px) |
+| `renders/01e_hero_teaser_v2x-sst_phases.png` | Hero teaser with both business cases, three phases (G2V, V2G, SST) |
+| `renders/09b_offer_with_sst.png` | Offer section with the SST card (2×2) |
 | `renders/09_offer.png` | "What we test" section: path chips and three offer cards |
 | `renders/08_sequencer_fault-run.png` | Sequencer after a run with injected fault (PWR-004 FAIL, PWR-005 SKIP) |
 | `renders/08b_sequencer_mobile.png` | Sequencer on a phone (390 px) |
