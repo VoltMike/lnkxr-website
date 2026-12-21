@@ -22,6 +22,8 @@ It is excluded from the published site via `_config.yml`.
 | `renders/06_haas-console_running.png` | HaaS console during a run with phase-loss derate |
 | `renders/06b_haas-console_power-path.png` | Console power path with circuit symbols |
 | `renders/01b_hero_grid-positioning.png` | Hero with the grid positioning (2026-12-21) |
+| `renders/01c_hero_teaser.png` | Hero teaser (V2G phase) with the standards flow under the logo |
+| `renders/01d_hero_teaser_mobile.png` | Hero teaser on a phone (390 px) |
 | `renders/09_offer.png` | "What we test" section: path chips and three offer cards |
 | `renders/08_sequencer_fault-run.png` | Sequencer after a run with injected fault (PWR-004 FAIL, PWR-005 SKIP) |
 | `renders/08b_sequencer_mobile.png` | Sequencer on a phone (390 px) |
