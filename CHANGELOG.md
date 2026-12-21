@@ -2,6 +2,15 @@
 
 ## v0.4 – Content polishing (in progress)
 
+### 2026-12-21 · Second business case: solid-state transformers (SST)
+- Hero teaser redrawn: grid bus on top, business case 1 V2X (EV ⇄ bidi wallbox) left, LNKXR test lab node centre
+  with dashed test links, business case 2 SST (SST → 800 V DC → AI rack / HPC charger) right; 9 s cycle G2V → V2G → SST.
+- Flow under the logo now has two rows: V2X (standards → pre-compliance → certification body → grid connection) and
+  SST (control · CHIL, DC/DC stages, 800 V DC output, protection → LNKXR validation → partner MV lab → field release).
+- Subline, signal strip (V2X · GRID · SST · HIL) and meta description name both business cases.
+- `#offer`: new SST card ("SST validation, controller to 800 V DC", MV tests with partner labs, standards still being
+  written); cards now 2×2.
+
 ### 2026-12-21 · Hero teaser: bidirectional charging and standards
 - Animated SVG over the empty lower band of the logo image (`.hx`): EV with battery level, bidirectional wallbox,
   LNKXR pre-compliance node with rotating ring, grid tower with AC wave. Energy pulses alternate every 3 s between
